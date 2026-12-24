@@ -1,0 +1,15 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local agent scratchpad
+scratchpad/
+
+# Python / local runtime
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

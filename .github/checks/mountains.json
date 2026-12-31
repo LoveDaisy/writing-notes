@@ -1,0 +1,1156 @@
+{
+  "articles": {
+    "series/mountains/01-mountains-1/寻找高山（1）.md": {
+      "identity": {
+        "type": "directors-cut",
+        "status": "published",
+        "routeId": "mountains-1",
+        "sourceId": "mountains-1",
+        "seriesId": "mountains",
+        "chapter": "1",
+        "firstPublished": "2023-11",
+        "url": "https://zhuanlan.zhihu.com/p/666675246"
+      },
+      "title": "寻找高山（一）",
+      "figures": [
+        "img/fig01_prominence_diagram.png",
+        "img/fig02_world_prominence_top20.png",
+        "img/photo01_aconcagua.jpg",
+        "img/sim01_everest_ebc.png",
+        "img/photo02_everest_ebc.jpg",
+        "img/sim02_rakaposhi_kkh.png",
+        "img/photo08_rakaposhi_kkh.jpg",
+        "img/photo03_rakaposhi_hunza.jpg",
+        "img/sim03_namcha_cliff.png",
+        "img/sim04_namcha_suosong.png",
+        "img/photo04_namcha_suosong_area.jpg",
+        "img/sim05_nanga_fairy_meadows.png",
+        "img/photo05_nanga_fairy_meadows.jpg",
+        "img/sim06_nanga_indus.png",
+        "img/photo09_nanga_kkh_overview.jpg",
+        "img/sim07_kangchenjunga_darjeeling.png",
+        "img/darjeeling-hills.jpg",
+        "img/photo07_kangchenjunga_darjeeling_tele.jpg",
+        "img/fig03_namcha_summit_360.png",
+        "img/fig04_namcha_scatter.png",
+        "img/fig05_peaks_envelope_4.png",
+        "img/sim08_gyala_peri.png",
+        "img/fig06_peaks_envelope_5.png",
+        "img/sim09_gongga_dadu.png"
+      ],
+      "figure_details_sha256": "d590f98e357f4312537b46b7d502fbb709959fa7b35f95f8b4ecd2f52fb27b7c",
+      "links": {
+        "https://altiora.wonderloom.space/method.html": 1,
+        "https://commons.wikimedia.org/wiki/File:Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Monte_Aconcagua.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG": 2,
+        "https://commons.wikimedia.org/wiki/File:Mt_Rakaposhi_2.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Namcha_Barwa_from_the_west.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:NangaParbatKKH.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:NangaParbatView.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:View_of_Rakaposhi_from_Hunza_valley.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school,darjeeling.jpg": 2,
+        "https://commons.wikimedia.org/wiki/Template:PD-self": 2,
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/": 10,
+        "https://creativecommons.org/licenses/by-sa/3.0": 6,
+        "https://creativecommons.org/licenses/by-sa/4.0": 6,
+        "https://creativecommons.org/licenses/by/2.0": 4,
+        "https://creativecommons.org/licenses/by/4.0/": 7,
+        "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM": 1,
+        "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth": 1,
+        "https://en.wikipedia.org/wiki/List_of_mountain_peaks_by_prominence": 1,
+        "https://en.wikipedia.org/wiki/Topographic_prominence": 1,
+        "https://eox.at/2025/03/sentinel-2-cloudless-2024/": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/altiora/README.md": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json": 1,
+        "https://registry.opendata.aws/copernicus-dem/": 1,
+        "https://upload.wikimedia.org/wikipedia/commons/3/35/World_top_peak_prominence.svg": 1,
+        "https://wonderloom.space/projects/altiora/": 1,
+        "https://wonderloom.space/writing/articles/mountains-2/": 1,
+        "https://wonderloom.space/writing/mountains/": 1,
+        "https://zhuanlan.zhihu.com/p/112712730": 2
+      },
+      "references_sha256": "1e98a11643576e3851406a713757d02809a3c0d6527b41203df18927846c9d44"
+    },
+    "series/mountains/02-mountains-2/寻找高山（2）.md": {
+      "identity": {
+        "type": "directors-cut",
+        "status": "published",
+        "routeId": "mountains-2",
+        "sourceId": "mountains-2",
+        "seriesId": "mountains",
+        "chapter": "2"
+      },
+      "title": "寻找高山（二）",
+      "figures": [
+        "img/fig01_angle_reduced_height.png",
+        "img/photo01_feilaisi_meili.jpg",
+        "img/fig02_meili_valley_profile.png",
+        "img/sim01_meili_valley_fill_compare.png",
+        "img/sim02_meili_wings_compare.png",
+        "img/fig03_wall_width_profiles.png",
+        "img/sim03_gongga_window_shift.png",
+        "img/sim04_namcha_parallax_shift.png",
+        "img/photo02_pokhara_annapurna.jpg",
+        "img/fig04_multidim_pareto.png"
+      ],
+      "figure_details_sha256": "2edfb33e5f95ca23ba6b1c2569f8acafea22a792a469ef1f4dba8b08a81c5637",
+      "links": {
+        "https://altiora.wonderloom.space/": 1,
+        "https://altiora.wonderloom.space/gongga.html": 1,
+        "https://altiora.wonderloom.space/method.html": 1,
+        "https://altiora.wonderloom.space/namcha.html": 1,
+        "https://altiora.wonderloom.space/namcha.html?mode=eyes": 1,
+        "https://arxiv.org/abs/2208.01600v2": 1,
+        "https://commons.wikimedia.org/wiki/File:The_Annapurna_range_from_Pokhara.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:梅里雪山_-_飞来寺观景台白塔_-_2025-05-10_01.jpg": 2,
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/": 5,
+        "https://creativecommons.org/licenses/by-sa/4.0/": 2,
+        "https://creativecommons.org/licenses/by/3.0/": 2,
+        "https://creativecommons.org/licenses/by/4.0/": 5,
+        "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM": 1,
+        "https://doi.org/10.1515/quageo-2015-0033": 1,
+        "https://eox.at/2025/03/sentinel-2-cloudless-2024/": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/README.md": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json": 1,
+        "https://opendatacommons.org/licenses/odbl/1-0/": 1,
+        "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/02-invisible-valley-to-mountain-wall/assets/mechanism_evidence.json": 1,
+        "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/02-invisible-valley-to-mountain-wall/assets/metrics_world_viewpoints.json": 1,
+        "https://registry.opendata.aws/copernicus-dem/": 1,
+        "https://wonderloom.space/projects/altiora/": 1,
+        "https://wonderloom.space/writing/articles/mountains-1/": 2,
+        "https://wonderloom.space/writing/articles/mountains-3/": 1,
+        "https://wonderloom.space/writing/mountains/": 1,
+        "https://www.openstreetmap.org/node/710090121": 1
+      },
+      "references_sha256": "2f5ace627e16b03e60ec4f57fd8703dd5b860be6a4218bd86110d8251cbc9e40"
+    },
+    "series/mountains/03-mountains-3/寻找高山（3）.md": {
+      "identity": {
+        "type": "directors-cut",
+        "status": "published",
+        "routeId": "mountains-3",
+        "sourceId": "mountains-3",
+        "seriesId": "mountains",
+        "chapter": "3"
+      },
+      "title": "寻找高山（三）",
+      "figures": [
+        "img/fig01_global_settlement_scan.png",
+        "img/fig02_population_regions.png",
+        "img/fig03_pareto_dimensions.png",
+        "img/fig04_skyline_archetypes.png",
+        "img/terrain01_pre_saint_didier.png",
+        "img/photo_pre_saint_didier.jpg",
+        "img/terrain02_charrat.png",
+        "img/photo_charrat_oven.jpg",
+        "img/photo_samolaco_somaggia.jpg",
+        "img/terrain03_samolaco.png",
+        "img/fig05_abyss_vs_wall.png",
+        "img/fig06_valley_floor_vs_abyss_skyline.png",
+        "img/photo_crans_montana.jpg",
+        "img/terrain07_crans_montana.png",
+        "img/terrain08_karimabad.png",
+        "img/photo_karimabad_hunza.jpg"
+      ],
+      "figure_details_sha256": "8af71201d54974467e1691aa48dd2309c283c4b3a27270dcd2927738c842ea80",
+      "links": {
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en": 4,
+        "https://altiora.wonderloom.space/method.html": 1,
+        "https://commons.wikimedia.org/wiki/File:Four_Banal_de_Charrat_(%C3%A9xterieur).jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Hunza_Valley_Karimabad.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Le_Mont-Blanc_depuis_Pr%C3%A9-Saint-Didier_-_panoramio.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Mountain_Fashion_%2846550467502%29.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Somaggia_Canale_Meretta.jpg": 2,
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/": 6,
+        "https://creativecommons.org/licenses/by-sa/3.0": 2,
+        "https://creativecommons.org/licenses/by-sa/4.0": 2,
+        "https://creativecommons.org/licenses/by/2.0": 2,
+        "https://creativecommons.org/licenses/by/4.0/": 8,
+        "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM": 1,
+        "https://download.geonames.org/export/dump/": 1,
+        "https://eox.at/2025/03/sentinel-2-cloudless-2024/": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/README.md": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/discovery_candidates.json": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json": 1,
+        "https://opendatacommons.org/licenses/odbl/1-0/": 1,
+        "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/abyss_wall_glo30.json": 1,
+        "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/pareto_frontier_glo30.json": 1,
+        "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/settlement_scan_regions.json": 1,
+        "https://registry.opendata.aws/copernicus-dem/": 1,
+        "https://wonderloom.space/projects/altiora/": 1,
+        "https://wonderloom.space/writing/articles/mountains-1/": 1,
+        "https://wonderloom.space/writing/articles/mountains-2/": 2,
+        "https://wonderloom.space/writing/articles/mountains-4/": 1,
+        "https://wonderloom.space/writing/mountains/": 1,
+        "https://www.naturalearthdata.com/about/terms-of-use/": 1,
+        "https://www.openstreetmap.org/way/134577805": 1,
+        "https://www.openstreetmap.org/way/650583685": 1
+      },
+      "references_sha256": "7830b9a895d9ecf8d0ed227c0e71f49ca9242c31163d8eedea1093329def31d0"
+    },
+    "series/mountains/04-mountains-4/寻找高山（4）.md": {
+      "identity": {
+        "type": "directors-cut",
+        "status": "published",
+        "routeId": "mountains-4",
+        "sourceId": "mountains-4",
+        "seriesId": "mountains",
+        "chapter": "4"
+      },
+      "title": "寻找高山（四）",
+      "figures": [
+        "img/photo_petersburg_400mm.jpg",
+        "img/photo_petersburg_95mm.jpg",
+        "img/fig01_focal_length_vs_distance.png",
+        "img/photo_toyama_tram.jpg",
+        "img/photo_amaharashi_train.jpg",
+        "img/photo_lapaz_traffic.jpg",
+        "img/photo_chamonix_crossing.jpg",
+        "img/photo_lete_gallery.jpg",
+        "img/photo_namik_courtyard.jpg",
+        "../03-mountains-3/img/photo_pre_saint_didier.jpg",
+        "img/photo_merapi_paddy.jpg",
+        "img/photo_azumino_train.jpg",
+        "img/photo_jikka_canal.jpg",
+        "img/photo_ushguli_cows.jpg",
+        "img/photo_taian_1929.jpg",
+        "img/photo_aksu_tianshan.jpg",
+        "../01-mountains-1/img/darjeeling-hills.jpg"
+      ],
+      "figure_details_sha256": "8b5d70218843d7f3ebabd7283bc534c1eb642c38043a1f457a26f8ed22319341",
+      "links": {
+        "http://creativecommons.org/publicdomain/zero/1.0/deed.en": 2,
+        "https://altiora.wonderloom.space/method.html": 1,
+        "https://apps.gov.bc.ca/pub/bcgnws/names/25218.html": 1,
+        "https://commons.wikimedia.org/wiki/File%3A%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_06_063_%22%E6%B3%B0%E5%AE%89%E9%A9%9B%E3%82%88%E3%82%8A%E6%B3%B0%E5%B1%B1%E3%82%92%E6%9C%9B%E3%82%80_%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg": 1,
+        "https://commons.wikimedia.org/wiki/File:%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%EF%BC%88%E6%B0%B7%E8%A6%8B%E7%B7%9A%E3%83%BB%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2861.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Azumino_01.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Centro_de_La_Paz_Bolivia_Illimani_-_panoramio.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Chamonix-Mont-Blanc_-_Avenue_de_l%27Aiguille_du_Midi_-_Vue_c%C3%B4t%C3%A9_aiguille_du_Midi_depuis_la_rue_du_Docteur_Paccard.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Cows_in_Ushguli,_June,_2018-2.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Gunung_Merapi_-_Sawah_-_Perumahan.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Jikka_Segi.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Le_Mont-Blanc_depuis_Pr%C3%A9-Saint-Didier_-_panoramio.jpg": 1,
+        "https://commons.wikimedia.org/wiki/File:Lete,_Nepal_(2007)a.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Namik_Village.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Outside_of_Aksu_with_Tian_Shan_range.jpg": 1,
+        "https://commons.wikimedia.org/wiki/File:Petersburg_Harbor_-_53248908036.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:Toyama_City_Tram_Line.jpg": 2,
+        "https://commons.wikimedia.org/wiki/File:View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school,darjeeling.jpg": 1,
+        "https://creativecommons.org/licenses/by-sa/2.0/": 3,
+        "https://creativecommons.org/licenses/by-sa/3.0": 2,
+        "https://creativecommons.org/licenses/by-sa/3.0/": 1,
+        "https://creativecommons.org/licenses/by-sa/4.0": 4,
+        "https://creativecommons.org/licenses/by-sa/4.0/": 4,
+        "https://creativecommons.org/licenses/by/2.0": 6,
+        "https://creativecommons.org/licenses/by/3.0": 2,
+        "https://creativecommons.org/licenses/by/4.0": 2,
+        "https://creativecommons.org/licenses/by/4.0/": 2,
+        "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/README.md": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/manifest.json": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/optical_geometry.json": 1,
+        "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/petersburg_data.json": 2,
+        "https://opendatacommons.org/licenses/odbl/1-0/": 1,
+        "https://registry.opendata.aws/copernicus-dem/": 1,
+        "https://wonderloom.space/projects/altiora/": 1,
+        "https://wonderloom.space/writing/articles/mountains-1/": 1,
+        "https://wonderloom.space/writing/articles/mountains-2/": 1,
+        "https://wonderloom.space/writing/articles/mountains-3/": 2,
+        "https://wonderloom.space/writing/mountains/": 1,
+        "https://www.news.cn/info/20230922/e5267fd0c0d74289b19227904ee4a366/c.html": 1,
+        "https://www.openstreetmap.org/copyright": 1,
+        "https://www.openstreetmap.org/way/114229578": 1,
+        "https://www.sou-yun.cn/Query.aspx?id=31759&type=poem": 1,
+        "https://zhuanlan.zhihu.com/p/112712730": 1
+      },
+      "references_sha256": "168a8d49fb497eebe7ac884358dd0c4bae79807f03141e4976dff89794893e72"
+    }
+  },
+  "images": [
+    {
+      "path": "series/mountains/01-mountains-1/img/fig01_prominence_diagram.png",
+      "sha256": "e1561f5c8e3784eb72a5798dcb697d890e9481d507595fad813fb8312b3b9199",
+      "bytes": 592989,
+      "dimensions": [
+        3480,
+        2010
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0 (Altiora visualization); underlying terrain data terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/fig02_world_prominence_top20.png",
+      "sha256": "e2cd1eba80117b5bbcfc52d984ec117badb8ef483f01ee78958f321185da82f8",
+      "bytes": 521871,
+      "dimensions": [
+        3840,
+        2910
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0 (Altiora visualization); underlying terrain data terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo01_aconcagua.jpg",
+      "sha256": "7bb9029f348a70a2b6608d2e7b95924ba2b04a210b2f1cc208de26a4aa916a72",
+      "bytes": 5513162,
+      "dimensions": [
+        4320,
+        3240
+      ],
+      "author": "Daniel Peppes Gauer",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Monte_Aconcagua.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim01_everest_ebc.png",
+      "sha256": "47fa6ee878a8fafeec640f87ea8ad1593351ad047b1a3ce187c69e39055e6b9a",
+      "bytes": 3368998,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo02_everest_ebc.jpg",
+      "sha256": "6b6d01e08f236d5c8349c5973b7e811eb923214779b6636fa0e9a0365582b6f1",
+      "bytes": 1173919,
+      "dimensions": [
+        3008,
+        2000
+      ],
+      "author": "Ocrambo (Commons attribution; author inferred from original uploader copyright claim)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim02_rakaposhi_kkh.png",
+      "sha256": "1fe6ef6fc082df12f0b49c6ae56eb6f693bdf3081e76e9f8ccaacf5c79a4b77d",
+      "bytes": 3144700,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo08_rakaposhi_kkh.jpg",
+      "sha256": "367779f4ce3514dd213b23eb644017eb8d72d754bbed3363b1bdce6545fd1260",
+      "bytes": 1696433,
+      "dimensions": [
+        5472,
+        3648
+      ],
+      "author": "Akbar Khan Niazi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mt_Rakaposhi_2.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo03_rakaposhi_hunza.jpg",
+      "sha256": "63709e57e2ca57f3e6d29f5f58755f74b35741b98ac4eb74d5eb1844a67bbda6",
+      "bytes": 15345184,
+      "dimensions": [
+        5323,
+        3553
+      ],
+      "author": "Wasif Mehmood Arain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_Rakaposhi_from_Hunza_valley.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim03_namcha_cliff.png",
+      "sha256": "c2f10e7420528b171b61761cc7fe615188097f3f8fa1dcf26e6bb931af31292d",
+      "bytes": 1825850,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim04_namcha_suosong.png",
+      "sha256": "004d2ddd3f757eb3d36dc5b2f5c7b050ae74ef6b643e17142b12e107d459c18e",
+      "bytes": 4250810,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo04_namcha_suosong_area.jpg",
+      "sha256": "edf1ecab4848ea2befe1ab4a5e2f72938d21465a52d75630531b36dfb9a93024",
+      "bytes": 2145225,
+      "dimensions": [
+        2000,
+        1333
+      ],
+      "author": "Cherry933",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Namcha_Barwa_from_the_west.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim05_nanga_fairy_meadows.png",
+      "sha256": "7e51450b63fa5b82efc09e68ed5a5ba2e8523aacfd678c31214f1f813ba215ec",
+      "bytes": 2578493,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo05_nanga_fairy_meadows.jpg",
+      "sha256": "795c2fea665b16e11e975990b41bbf4be26b24e97e2ee3578739ad484b849e3d",
+      "bytes": 225535,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "author": "Hafiz Muhammad Umar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:NangaParbatView.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim06_nanga_indus.png",
+      "sha256": "2b929b6c48f73e57866c7cb23bd1c1981b4b23fafc51b60c3f7b2aedcfc4e17b",
+      "bytes": 4416090,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo09_nanga_kkh_overview.jpg",
+      "sha256": "94d1feb71f2b58f031bb7c271128e6d4c42b0510927636867a91713c7871b24c",
+      "bytes": 1157045,
+      "dimensions": [
+        2977,
+        1898
+      ],
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:NangaParbatKKH.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim07_kangchenjunga_darjeeling.png",
+      "sha256": "991d3fc9313e9ab97e812ce1a00f4bb0d77febf0661ec29f4d07cb180a607b18",
+      "bytes": 3331947,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/darjeeling-hills.jpg",
+      "sha256": "03838cb97953802976d1bb4715690d583bdabec8e0caca6e6a3fbf9ae7495f14",
+      "bytes": 102347,
+      "dimensions": [
+        1080,
+        810
+      ],
+      "author": "Chenu2607",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_kanchenjunga_and_darjeeling_hills_from_st.pauls_school,darjeeling.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/photo07_kangchenjunga_darjeeling_tele.jpg",
+      "sha256": "5a77e0a5ccd858a87c1b1e3cb14aaa5f0a3e624bfff20b60e49e167b8d156609",
+      "bytes": 2406866,
+      "dimensions": [
+        3088,
+        2056
+      ],
+      "author": "Judith",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Darjeeling_with_the_Himalayas_and_the_Kangchenjunga_in_the_backdrop.jpg"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/fig03_namcha_summit_360.png",
+      "sha256": "cb94e19a68fa3159a68214328e5fab71a0d9fc28db6145948fa985ea6652672f",
+      "bytes": 2642742,
+      "dimensions": [
+        4080,
+        1575
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0 (Altiora visualization); underlying terrain data terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/fig04_namcha_scatter.png",
+      "sha256": "558649a07e0ee29b5b88b803ef64c9a37c2b819956d884178d04701eac8e5a9a",
+      "bytes": 1611068,
+      "dimensions": [
+        3300,
+        2160
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0 (Altiora visualization); underlying terrain data terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/fig05_peaks_envelope_4.png",
+      "sha256": "15438031b79055e17d62496d6150efab6dc50fc66ad9404b1f7638f679b86c10",
+      "bytes": 716925,
+      "dimensions": [
+        3480,
+        2220
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0 (Altiora visualization); underlying terrain data terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim08_gyala_peri.png",
+      "sha256": "0abd605d9790a807ffe8edf551ff078bd90153dafec2fada9ba09cd39f3784cf",
+      "bytes": 2644426,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/fig06_peaks_envelope_5.png",
+      "sha256": "cd57150d181894a16de0925fc8300ef772f2d8ec1ce1064e967225e0b9768b75",
+      "bytes": 840213,
+      "dimensions": [
+        3480,
+        2220
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0 (Altiora visualization); underlying terrain data terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/01-mountains-1/img/sim09_gongga_dadu.png",
+      "sha256": "c28e3681ffde1f350ea1e1362e4aceffa2d3ec2043cf5328a55de1718ca5df4a",
+      "bytes": 2358291,
+      "dimensions": [
+        3660,
+        2318
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/fig01_angle_reduced_height.png",
+      "sha256": "4dccf3b0aefcee05cc29f18c21827334f3b87221ccd0183be5f5e509fb62f51b",
+      "bytes": 494185,
+      "dimensions": [
+        3600,
+        3000
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/photo01_feilaisi_meili.jpg",
+      "sha256": "24b5ef84e3372fb0fa412e7277beec238fee76502e3ffc16402f96bb01185ab7",
+      "bytes": 3597546,
+      "dimensions": [
+        3840,
+        2883
+      ],
+      "author": "瑞丽江的河水 (xiliuheshui)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:梅里雪山_-_飞来寺观景台白塔_-_2025-05-10_01.jpg"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/fig02_meili_valley_profile.png",
+      "sha256": "279c870264c6dcf8e9c1fde49c0e39ce3076922395ce0af08a8fa25d468ab0e1",
+      "bytes": 538747,
+      "dimensions": [
+        3600,
+        2250
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/sim01_meili_valley_fill_compare.png",
+      "sha256": "bdd816b61a6e2f1a2d084b67f4cf776d8d580c9c07aa9ed0928963b3a36d7937",
+      "bytes": 5819842,
+      "dimensions": [
+        3600,
+        4380
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX 2024 imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/sim02_meili_wings_compare.png",
+      "sha256": "cfb5bcdd0ee391c58f77be0fb2dc2f0c0781f26a944bd72fbea4edbe3d69bf39",
+      "bytes": 6123388,
+      "dimensions": [
+        3600,
+        4380
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX 2024 imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/fig03_wall_width_profiles.png",
+      "sha256": "a28f7d031f34c759f221ab2f65ea70c4c82c15c40e1b34cdf19d6050afba16cb",
+      "bytes": 611591,
+      "dimensions": [
+        3600,
+        3300
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/sim03_gongga_window_shift.png",
+      "sha256": "4402c28fc83d37270f88e48856c96e567aac5a91a27f9a3bcc88942b01224f33",
+      "bytes": 1268326,
+      "dimensions": [
+        3600,
+        3150
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX 2024 imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/sim04_namcha_parallax_shift.png",
+      "sha256": "b39dad682b32997f155ebcd6262b9b12962cb9a941605217c1dde466e8bc7ce2",
+      "bytes": 1725952,
+      "dimensions": [
+        3600,
+        3150
+      ],
+      "author": "Altiora",
+      "license": "CC BY-NC-SA 4.0 (EOX 2024 imagery derivative); Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/photo02_pokhara_annapurna.jpg",
+      "sha256": "acddeb49fc83cd7d417d8f35c3202047767ee2a219374f316daf8c449d7bfe5d",
+      "bytes": 2335740,
+      "dimensions": [
+        3840,
+        2560
+      ],
+      "author": "Jean-Marie Hullot (Jmhullot); 2022 processing by UnpetitproleX",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Annapurna_range_from_Pokhara.jpg"
+    },
+    {
+      "path": "series/mountains/02-mountains-2/img/fig04_multidim_pareto.png",
+      "sha256": "a3052867f16a6876ddb79b97afba1c952fa06b4d6dcbaaac812977a779455cb4",
+      "bytes": 494421,
+      "dimensions": [
+        3600,
+        2400
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms also apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/fig01_global_settlement_scan.png",
+      "sha256": "19aa4ac13dc2aa492b0cf0d573bb63706e596e2cdcd1c261a2d4b47d0171a6ee",
+      "bytes": 670306,
+      "dimensions": [
+        3900,
+        2400
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/fig02_population_regions.png",
+      "sha256": "16aae63e308a77eb0552365fe26806c26396ab8c815e0be2b569b4fa274a8f18",
+      "bytes": 345888,
+      "dimensions": [
+        3900,
+        2400
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/fig03_pareto_dimensions.png",
+      "sha256": "08587f8a951fc6bfc0939c1097ea37dd14d445ed095857e61f6650e8a7d51d5d",
+      "bytes": 725072,
+      "dimensions": [
+        4200,
+        2400
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/fig04_skyline_archetypes.png",
+      "sha256": "653491592f9dd02cc91accf49b9a56703bdb2ff5f55a5d4f2052fd370a46a113",
+      "bytes": 473500,
+      "dimensions": [
+        3900,
+        2700
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/terrain01_pre_saint_didier.png",
+      "sha256": "6e450e6248302512a7e160fb677cc2d0be29bbd2a10f34c69289aadd2c692b49",
+      "bytes": 2482817,
+      "dimensions": [
+        3660,
+        2229
+      ],
+      "author": "Altiora; satellite imagery by EOX IT Services GmbH",
+      "license": "CC BY-NC-SA 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/photo_pre_saint_didier.jpg",
+      "sha256": "5b944753d4c9af4b244ddb11beec2e18cfa59a7711316991d50b62347e4725ed",
+      "bytes": 663283,
+      "dimensions": [
+        2516,
+        1250
+      ],
+      "author": "Gilles Guillamot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Blanc_depuis_Pr%C3%A9-Saint-Didier_-_panoramio.jpg"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/terrain02_charrat.png",
+      "sha256": "fdf36ef404c0515a1978fabb6f29ccbdab31962aa8d3cee2a080e3456c5d99f2",
+      "bytes": 2982942,
+      "dimensions": [
+        3660,
+        2229
+      ],
+      "author": "Altiora; satellite imagery by EOX IT Services GmbH",
+      "license": "CC BY-NC-SA 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/photo_charrat_oven.jpg",
+      "sha256": "3f22fb74100562c6ebe64b75c06a5fefe29f24e71a99e848ba2619b25070f879",
+      "bytes": 5380809,
+      "dimensions": [
+        4624,
+        3472
+      ],
+      "author": "Eginhard",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Four_Banal_de_Charrat_(%C3%A9xterieur).jpg"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/photo_samolaco_somaggia.jpg",
+      "sha256": "9069f766aecc3c3b396e6b96abd34ab18717d4c12fbd12fc2e32fa1d9fc30adf",
+      "bytes": 2023047,
+      "dimensions": [
+        2560,
+        1920
+      ],
+      "author": "Torsade de Pointes",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Somaggia_Canale_Meretta.jpg"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/terrain03_samolaco.png",
+      "sha256": "2599d794cabba859df3a02b417c63a922589baf30370bf279f6869ea6f20af5f",
+      "bytes": 2214865,
+      "dimensions": [
+        3660,
+        2229
+      ],
+      "author": "Altiora; satellite imagery by EOX IT Services GmbH",
+      "license": "CC BY-NC-SA 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/fig05_abyss_vs_wall.png",
+      "sha256": "55462eba30e9436c2fa2b0ff9e2faf620d23cba22890bd3c8564f8e2e50f5d85",
+      "bytes": 546654,
+      "dimensions": [
+        4200,
+        2700
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/fig06_valley_floor_vs_abyss_skyline.png",
+      "sha256": "b41ffb7e9c8d82df734000e5a3474275907b1eb077772872d72c5432bccd1954",
+      "bytes": 486437,
+      "dimensions": [
+        4500,
+        3000
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/photo_crans_montana.jpg",
+      "sha256": "f760d47459227e0ed6041ebfd3eee5c30af001dfcab8d2312ecf2ea851a73733",
+      "bytes": 22400544,
+      "dimensions": [
+        5208,
+        3992
+      ],
+      "author": "Paolo Gamba",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mountain_Fashion_%2846550467502%29.jpg"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/terrain07_crans_montana.png",
+      "sha256": "7676c1811674812806bc0b6e8ae76301a0f504d72a85242ebe3650ba59d32d51",
+      "bytes": 3029251,
+      "dimensions": [
+        3660,
+        2229
+      ],
+      "author": "Altiora; satellite imagery by EOX IT Services GmbH",
+      "license": "CC BY-NC-SA 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/terrain08_karimabad.png",
+      "sha256": "7082f9bdd89184a4396da0b16aff47a59e56eec4a21ccde83db31251cdac6051",
+      "bytes": 4243328,
+      "dimensions": [
+        3660,
+        2229
+      ],
+      "author": "Altiora; satellite imagery by EOX IT Services GmbH",
+      "license": "CC BY-NC-SA 4.0; Copernicus DEM terms apply",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/03-mountains-3/img/photo_karimabad_hunza.jpg",
+      "sha256": "e1ef6b7f7e48511a647c49988f6dc5d8b0388d93958178fcecc7cdaf063e2a49",
+      "bytes": 7800724,
+      "dimensions": [
+        5312,
+        2988
+      ],
+      "author": "Waleedshahid",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Hunza_Valley_Karimabad.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_petersburg_400mm.jpg",
+      "sha256": "c3478da3960d3e9dd7bb31422a7e0f19170a923c2981e41aeee1a9ca1c8ee13c",
+      "bytes": 375373,
+      "dimensions": [
+        960,
+        1440
+      ],
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Devil%27s_Thumb_Looms_over_Petersburg_Harbor.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_petersburg_95mm.jpg",
+      "sha256": "3a52557925e5f5b6f89a715e8738a56a130a4ba10f4fe58e3f7735c87425f9b0",
+      "bytes": 235681,
+      "dimensions": [
+        1280,
+        590
+      ],
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Petersburg_Harbor_-_53248908036.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/fig01_focal_length_vs_distance.png",
+      "sha256": "41b50b2ff9a0b8c6e236cc0ec4fc0692aa31bb50ae4b9f86d0f6c2fd9f99e090",
+      "bytes": 506944,
+      "dimensions": [
+        4800,
+        3300
+      ],
+      "author": "Altiora",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page_url": "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/manifest.json"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_toyama_tram.jpg",
+      "sha256": "b93f398270126d4184b838f6bd048de84d0c1849dcb59b0789143177d5d74fde",
+      "bytes": 666348,
+      "dimensions": [
+        1920,
+        1440
+      ],
+      "author": "Syuzo Tsushima",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyama_City_Tram_Line.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_amaharashi_train.jpg",
+      "sha256": "7102d0007cf6fbfbedfa2417d2f53bc5c5168c9158d26783b2027b4b873f4f6e",
+      "bytes": 523447,
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "author": "くろふね",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8%EF%BC%88%E6%B0%B7%E8%A6%8B%E7%B7%9A%E3%83%BB%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2861.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_lapaz_traffic.jpg",
+      "sha256": "e4df4f97c462dcdd5a09f26d3093dfe3b853b4cb96beeaf4b47c90ab5991c486",
+      "bytes": 695440,
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "author": "Va de Carro",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Centro_de_La_Paz_Bolivia_Illimani_-_panoramio.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_chamonix_crossing.jpg",
+      "sha256": "0cc23c9bd6d9c984ee57c530a4413ff902284a03d05f47f4ed267cc1e71de7c4",
+      "bytes": 762598,
+      "dimensions": [
+        1280,
+        1707
+      ],
+      "author": "Romainbehar",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Chamonix-Mont-Blanc_-_Avenue_de_l%27Aiguille_du_Midi_-_Vue_c%C3%B4t%C3%A9_aiguille_du_Midi_depuis_la_rue_du_Docteur_Paccard.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_lete_gallery.jpg",
+      "sha256": "3d75891843018ca20e183728c1979b51cf4ca00a8329ed8ab49cf9a63142180c",
+      "bytes": 656731,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "author": "Argenberg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lete,_Nepal_(2007)a.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_namik_courtyard.jpg",
+      "sha256": "76eb01d95ac34ce4878c03dca6668ad9a1dd6aabd2ff156ce0000d688e2d7e61",
+      "bytes": 841019,
+      "dimensions": [
+        1200,
+        1800
+      ],
+      "author": "Suraj Bisht",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Namik_Village.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_merapi_paddy.jpg",
+      "sha256": "38ade046c9c2dd51cba976e7784bafd8b677a8d487daaf1cd3cb6e1b02ae50d9",
+      "bytes": 303101,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "author": "Petra Farohmawati",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Gunung_Merapi_-_Sawah_-_Perumahan.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_azumino_train.jpg",
+      "sha256": "e65e156daa51cd14091ece0298e512ff8976d4ec3782325123ef466d3dc2f126",
+      "bytes": 371937,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "author": "Kuraken",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Azumino_01.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_jikka_canal.jpg",
+      "sha256": "955ab6cc749244a4aa451bfa7f4de5482c3c97395f2496888ab4231c16fffeab",
+      "bytes": 714519,
+      "dimensions": [
+        1920,
+        1440
+      ],
+      "author": "Qurren",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jikka_Segi.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_ushguli_cows.jpg",
+      "sha256": "9ee18df8f51c91ed323a3344573d927d98e74b0fb5e10d8a0e4af480503f4e20",
+      "bytes": 833967,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "author": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Cows_in_Ushguli,_June,_2018-2.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_taian_1929.jpg",
+      "sha256": "76ee0dd6fc9c5693c2da40622139918bb081ddd49202e782780d29355311b2db",
+      "bytes": 552773,
+      "dimensions": [
+        2208,
+        1581
+      ],
+      "author": "《亚细亚大观》第六册",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File%3A%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_06_063_%22%E6%B3%B0%E5%AE%89%E9%A9%9B%E3%82%88%E3%82%8A%E6%B3%B0%E5%B1%B1%E3%82%92%E6%9C%9B%E3%82%80_%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File%3A%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_06_063_%22%E6%B3%B0%E5%AE%89%E9%A9%9B%E3%82%88%E3%82%8A%E6%B3%B0%E5%B1%B1%E3%82%92%E6%9C%9B%E3%82%80_%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg"
+    },
+    {
+      "path": "series/mountains/04-mountains-4/img/photo_aksu_tianshan.jpg",
+      "sha256": "ab91de1433827a1e0e55089e0a59efeab276777defc7d37e50f4c00f7f846512",
+      "bytes": 189881,
+      "dimensions": [
+        1600,
+        565
+      ],
+      "author": "B_Aichner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Outside_of_Aksu_with_Tian_Shan_range.jpg"
+    }
+  ],
+  "closing": {
+    "article": "series/mountains/04-mountains-4/寻找高山（4）.md",
+    "sha256": "4d711c9c9f9c04421ab30845c58313e0ff464f8f8bd5f2636822830fd0efcc50",
+    "start": "## 4. 山脚下的人\n\n",
+    "end": "## 参考资料与图像署名"
+  },
+  "research_links": [
+    "https://github.com/LoveDaisy/Altiora/blob/main/altiora/README.md",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/01-finding-high-mountains/assets/manifest.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/README.md",
+    "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/02-invisible-valley-to-mountain-wall/assets/metrics_world_viewpoints.json",
+    "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/02-invisible-valley-to-mountain-wall/assets/mechanism_evidence.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/02-invisible-valley-to-mountain-wall/assets/manifest.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/README.md",
+    "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/settlement_scan_regions.json",
+    "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/pareto_frontier_glo30.json",
+    "https://raw.githubusercontent.com/LoveDaisy/Altiora/main/articles/03-looking-up-from-human-settlements/assets/abyss_wall_glo30.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/discovery_candidates.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/03-looking-up-from-human-settlements/assets/manifest.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/petersburg_data.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/README.md",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/optical_geometry.json",
+    "https://github.com/LoveDaisy/Altiora/blob/main/articles/04-scale-and-lens/assets/manifest.json"
+  ],
+  "reader_urls": [
+    "https://wonderloom.space/writing/mountains/",
+    "https://wonderloom.space/writing/articles/mountains-1/",
+    "https://wonderloom.space/writing/articles/mountains-2/",
+    "https://wonderloom.space/writing/articles/mountains-3/",
+    "https://wonderloom.space/writing/articles/mountains-4/",
+    "https://wonderloom.space/projects/altiora/",
+    "https://altiora.wonderloom.space/",
+    "https://altiora.wonderloom.space/gongga.html",
+    "https://altiora.wonderloom.space/namcha.html",
+    "https://altiora.wonderloom.space/namcha.html?mode=eyes",
+    "https://altiora.wonderloom.space/method.html"
+  ]
+}

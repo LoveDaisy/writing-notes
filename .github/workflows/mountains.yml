@@ -1,0 +1,31 @@
+name: Mountains publication audit
+
+on:
+  pull_request:
+    paths:
+      - 'series/mountains/**'
+      - 'README.md'
+      - '.gitattributes'
+      - '.github/checks/mountains.json'
+      - '.github/checks/README.md'
+      - '.github/scripts/check_mountains.py'
+      - '.github/scripts/test_check_mountains.py'
+      - '.github/workflows/mountains.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          lfs: true
+          persist-credentials: false
+      - name: Verify manuscripts, original images and citations
+        run: python3 -B .github/scripts/check_mountains.py
+      - name: Verify audit regression probes
+        run: python3 -B -m unittest discover -s .github/scripts -p 'test_check_mountains.py' -v

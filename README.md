@@ -17,4 +17,4 @@ Wonderloom（[wonderloom.space](https://wonderloom.space/)）的共享内容仓�
 | 系列 | 文章 |
 | --- | --- |
 | 色彩空间与光谱渲染 | [色彩空间基础](series/colour-space-spectral-rendering/01-color-space-basics/色彩空间基础.md) · [色彩空间表示与转换](series/colour-space-spectral-rendering/02-color-space-conversion/色彩空间表示与转换.md) · [光谱渲染的几个例子](series/colour-space-spectral-rendering/03-spectral-rendering/光谱渲染的几个例子.md) |
-| 寻找高山 | [寻找高山（1）](series/mountains/01-mountains-1/寻找高山（1）.md) |
+| 寻找高山 | [寻找高山（1）](series/mountains/01-mountains-1/寻找高山（1）.md) · [寻找高山（2）](series/mountains/02-mountains-2/寻找高山（2）.md) · [寻找高山（3）](series/mountains/03-mountains-3/寻找高山（3）.md) · [寻找高山（4）](series/mountains/04-mountains-4/寻找高山（4）.md) |
